@@ -1,0 +1,7 @@
+/* Header styles are intentionally minimal — Tailwind handles styling.
+	 If Tailwind isn't available, add fallback rules here. */
+
+:host {
+	display: block;
+}
+

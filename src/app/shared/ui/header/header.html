@@ -1,0 +1,65 @@
+<header class="bg-gray-50 border-b border-gray-200">
+  <div class="mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="h-16 flex items-center justify-between">
+      <div class="flex items-center">
+        <a class="flex items-center gap-3" routerLink="/">
+          <span
+            class="inline-flex items-center justify-center h-10 w-10 rounded-md bg-indigo-600 text-white font-bold"
+            >E</span
+          >
+          <span routerLink="/" class="text-lg font-semibold text-gray-800 cursor-pointer"
+            >E-Store</span
+          >
+        </a>
+      </div>
+
+      <nav class="hidden md:flex items-center gap-6">
+        <a routerLink="/products" class="text-gray-700 hover:text-indigo-600 cursor-pointer"
+          >Shop</a
+        >
+        <a routerLink="/cart" class="text-gray-700 hover:text-indigo-600 cursor-pointer">Cart</a>
+        <a routerLink="/order-history" class="text-gray-700 hover:text-indigo-600 cursor-pointer"
+          >Orders</a
+        >
+        <a routerLink="/wishlist" class="text-gray-700 hover:text-indigo-600 cursor-pointer"
+          >Wishlist</a
+        >
+        <a routerLink="/profile" class="text-gray-700 hover:text-indigo-600 cursor-pointer"
+          >Profile</a
+        >
+      </nav>
+
+      <div class="flex items-center gap-3">
+        <a
+          routerLink="auth/login"
+          class="text-sm text-gray-700 hover:text-indigo-600 cursor-pointer"
+          >Sign in</a
+        >
+        <a
+          routerLink="auth/signup"
+          class="ml-2 px-3 py-1.5 bg-indigo-600 text-white rounded-md text-sm hover:bg-indigo-700 cursor-pointer"
+          >Sign up</a
+        >
+        <button
+          class="md:hidden inline-flex items-center justify-center p-2 rounded-md text-gray-600 hover:bg-gray-100"
+          aria-label="Open menu"
+        >
+          <svg
+            class="h-6 w-6"
+            fill="none"
+            stroke="currentColor"
+            viewBox="0 0 24 24"
+            xmlns="http://www.w3.org/2000/svg"
+          >
+            <path
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="2"
+              d="M4 6h16M4 12h16M4 18h16"
+            ></path>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </div>
+</header>

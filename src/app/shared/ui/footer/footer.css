@@ -1,0 +1,13 @@
+/* Footer fallbacks when Tailwind is not available */
+:host {
+  display: block;
+}
+
+footer {
+  background: #ffffff;
+  border-top: 1px solid #e6e9ef;
+}
+
+footer .text-sm {
+  color: #374151;
+}
